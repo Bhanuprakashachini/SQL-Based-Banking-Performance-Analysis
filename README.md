@@ -254,6 +254,6 @@ Banking-Analytics-Using-SQL/
 
 ## 📬 Contact
 
-**Bhanu**
+**Bhanu Prakash** 
 
 If you found this project useful, feel free to connect and explore more analytics projects.
